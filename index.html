@@ -110,8 +110,8 @@
   </style>
 </head>
 <body>
-  <img src="mirthalkombatlogo.jpg" style="width:20%;height:20%;"></img>
-</br>
+  <img src="mirthalkombatlogo.jpg" alt="Mirthal Kombat" style="width:20%;height:20%;">
+  <br>
   <div id="ladder-section">
     <div id="ladder"></div>
   </div>
@@ -311,6 +311,7 @@
         }
 
         positionAll();
+        statusEl.textContent = "";
         new ResizeObserver(positionAll).observe(sectionEl);
 
         // Player portrait — left of the ladder, centred on the seam between step 0 and 1

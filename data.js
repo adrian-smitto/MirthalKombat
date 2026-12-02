@@ -10,7 +10,7 @@ window.LADDER_DATA = {
       "url": "assets/portraits/michael-caine.jpg",
       "name": "Michael Caine",
       "date": "2026-12-01",
-      "source": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif/lossy-page1-500px-Actor_Michael_Caine_1967_%28JOKAHBL3E_H04-1%29_%28cropped2%29.tif.jpg"
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sir_Michael_Caine%2C_28th_EFA_Awards_2015%2C_Berlin_%28cropped2%29.jpg"
     },
     {
       "url": "assets/portraits/patrick-stewart.jpg",

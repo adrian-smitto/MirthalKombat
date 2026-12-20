@@ -13,6 +13,11 @@ original spec is in `docs/idea.md`.
    like a 1960s film still, doesn't read as "recently passed". Wikimedia Commons is the first
    place to look: `Category:<Name> by year` subcategories give the photo's year. Prefer a
    close, front-facing face; the portrait frame is a tall rectangle.
+   **Frame it head-and-shoulders** like the existing portraits (Patrick Stewart, Warren
+   Buffett, Michael Caine): the face fills the upper half, with collar/tie at the bottom. A
+   half-body crop looks wrong next to them (user feedback, 2026-12-20). A landscape or
+   wide shot is fine as a source: crop the full-resolution original (not a small thumbnail)
+   to roughly 3:4 around the head, then resize.
 3. **Download the photo into `assets/portraits/<name-slug>.<ext>`** (about 500px wide; avoid
    multi-MB originals). Never hotlink: Google thumbnails and news-site URLs break, and
    Wikimedia rate-limits clients without a descriptive User-Agent.

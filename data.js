@@ -1,6 +1,12 @@
 window.LADDER_DATA = {
   "portraits": [
     {
+      "url": "assets/portraits/luis-landriscina.jpg",
+      "name": "Luis Landriscina",
+      "date": "2026-12-19",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/5f/LUIS_LANDRISCINA_2024.jpg"
+    },
+    {
       "url": "assets/portraits/warren-buffett.webp",
       "name": "Warren Buffett",
       "date": "2026-12-01",

@@ -1,6 +1,18 @@
 window.LADDER_DATA = {
   "portraits": [
     {
+      "url": "assets/portraits/clint-eastwood.jpg",
+      "name": "Clint Eastwood",
+      "date": "2026-12-22",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg"
+    },
+    {
+      "url": "assets/portraits/lance-henriksen.jpg",
+      "name": "Lance Henriksen",
+      "date": "2026-12-17",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/59/Lance_Henriksen_%2854467154226%29.jpg"
+    },
+    {
       "url": "assets/portraits/luis-landriscina.jpg",
       "name": "Luis Landriscina",
       "date": "2026-12-19",
